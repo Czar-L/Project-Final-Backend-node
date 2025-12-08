@@ -29,20 +29,6 @@ export const deleteProductService = async (id) => {
   )
 }
 
-/*
-export const editProductService = async (id, product) => {
-  return(
-    new Promise(async (res, rej) => {
-      try{
-        const newProduct = await actualizarProducto(id, product)
-        res(newProduct)
-      }catch(error){
-        rej(error)
-      }
-    })
-  )
-}*/
-
 export const getAllProductsService = async () => {
   return(
     new Promise(async (res,rej)=> {
