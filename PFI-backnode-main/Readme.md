@@ -24,7 +24,7 @@ PFI-backnode/
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/nicor528/PFI-backnode.git
+git clone https://github.com/Zar-L/PFI-backnode.git
 cd PFI-backnode
 ```
 
