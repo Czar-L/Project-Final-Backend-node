@@ -1,7 +1,3 @@
-/*import {
-    getAllProductsService,
-    getProductByIdService
-} from "../services/products.services.js"*/
 import * as productService from "../services/products.services.js"
 
 export const addProduct = async (req, res) => {
@@ -28,22 +24,6 @@ export const deleteProduct = async (req, res) => {
     }  
 }
 
-/*
-export const editProduct = async (req, res) => {
-    try{
-        const id = req.params.id
-        const product = req.body
-        if (id && product){
-            const newProduct = await productService.editProductService(id, product)
-            res.status(200).json(newProduct);
-        }else{
-            res.status(400).json(error)
-        }
-    }catch(error){
-        res.status(500).send()
-    }
-}*/
-
 export const getAllProducts = async (req, res) => {
     try{
         console.log("paso1")
@@ -53,7 +33,6 @@ export const getAllProducts = async (req, res) => {
     }catch(error){
         res.status(500).send()
     }
-
 };
 
 export const getProductById = async (req, res) => {
