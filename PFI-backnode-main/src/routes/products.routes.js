@@ -17,9 +17,4 @@ routes.post("/products/create",authentication, addProduct)
 
 routes.delete("/products/:id",authentication, deleteProduct)
 
-//routes.put("/products/:id", editProduct)
-
-//routes.post("/products", )
-
-
 export default routes;
